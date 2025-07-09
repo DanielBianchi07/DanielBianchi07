@@ -1,6 +1,6 @@
 # 💫 About Me:
 ## Educação:
-- Estudante de Análise e Desenvolvimento de Sistemas na Fatec Rio Preto.
+- Recém formado em Análise e Desenvolvimento de Sistemas na Fatec Rio Preto.
 
 ## Experiência Profissional:
 - Atualmente trabalhando como estagiário em uma empresa de desenvolvimento de software que utiliza a plataforma de desenvolvimento Low-Code Genexus.
