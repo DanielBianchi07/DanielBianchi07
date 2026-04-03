@@ -1,23 +1,28 @@
 # 💫 About Me:
 ## Educação:
+- Formado em eletro-eletrônica pelo SENAI.
 - Recém formado em Análise e Desenvolvimento de Sistemas na Fatec Rio Preto.
 
 ## Experiência Profissional:
-- Atualmente trabalhando como estagiário em uma empresa de desenvolvimento de software que utiliza a plataforma de desenvolvimento Low-Code Genexus.
-- Participando de reuniões frequentes para alinhamento de tarefas, recebimento de demandas e troca de informações com a equipe, e quando solicitado, realizo a tomada de decisão.
-- Contribuindo com ideias e sugestões para melhorias nos processos e metodologias da empresa.
+- Atualmente trabalhando como desenvolvedor mobile em uma empresa de Agrotecnologia que utiliza a dart/flutter para criação de aplicativos para automações de dispositivos embarcados.
+- Responsável por manter, desenvolver, validar e planejar sprints de tarefas relacionadas a manutenção de um dos aplicativos da empresa.
+- Buscando conhecimento para cada vez mais conseguir contribuir com ideias e sugestões para melhorias no desenvolvimento, dos processos e das metodologias da empresa.
 
 ## Histórico de Programação:
-- Minha primeira linguagem de programação foi Python.
-- Atualmente, estou estudando desenvolvimento de sistemas web em C#/.NET.
+- Minha primeira linguagem de programação foi Python a qual foi feito meu Trabalho de Conclusão de Curso relativo a um ChatBot com IA do ChatGPT denominado FinSmart que teria como objetivo oferecer insigths de investimentos para o usuário baseado em notícias e gráficos/dados numéricos de ações, acontecimentos políticos e geográficos, etc.
+- Atualmente trabalho com desenvolvimento de aplicativos mobile offlines utilizados em sistemas embarcados em maquinários agrícolas.
+- Em paralelo, estou estudando desenvolvimento de sistemas web em C#/.NET focando principalmente em back-end com C#, entity framework core e aspnet identity criando diversas API's.
+- Tenho um sistema maduro rodando em uma empresa familiar (De um parente meu) responsável por fazer cadastros de clientes, ordens de serviço, abertura e fechamento de caixa, financeiros, autenticação e autorização, etc. criado em conjunto com um amigo onde fiquei responsável por toda a criação do back-end e regras de negócio.
 
 ## Aprendizado Contínuo:
 - Buscando aumentar meu conhecimento em programação orientada a objetos utilizando C#.
 - Interesse na área de desenvolvimento de software utilizando C#.
+- Interesse em desenvolvimento de sistemas e aplicativos que se integrem con inteligência artificial.
 
 ## Aspirações:
 - Buscando desafios e oportunidades para aprimorar minhas habilidades.
 - Sempre ansioso para contribuir de maneira significativa para o mundo em constante evolução da tecnologia.
+- Fascinado em melhorar processos e facilitar a vida dos colaboradores da empresa, e dos clientes que utilizam as soluções da empresa.
 
 
 ## 🌐 Socials:
